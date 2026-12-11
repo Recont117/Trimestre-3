@@ -1,4 +1,4 @@
-USE db_agendamiento_citas;
+USE db_agendamiento_citas; 
 
 -- ====================================================================================================
 -- CATEGORÍA 1: CONSULTAS BÁSICAS (SELECT Y DISTINCT)
