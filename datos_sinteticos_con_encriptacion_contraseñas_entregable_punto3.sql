@@ -1,4 +1,4 @@
-USE db_agendamiento_citas;
+USE db_agendamiento_citas; 
 
 -- Limpiar tablas respetando restricciones de llaves foráneas
 SET FOREIGN_KEY_CHECKS = 0;
